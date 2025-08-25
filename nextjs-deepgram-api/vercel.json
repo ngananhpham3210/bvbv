@@ -1,6 +1,6 @@
 {
   "functions": {
-    "nextjs-deepgram-api/pages/api/transcribe.js": {
+    "pages/api/transcribe.js": {
       "maxDuration": 300
     }
   },
