@@ -1,0 +1,10 @@
+{
+  "functions": {
+    "pages/api/transcribe.js": {
+      "maxDuration": 300
+    }
+  },
+  "env": {
+    "DEEPGRAM_API_KEY": "d6bf3bf38250b6370e424a0805f6ef915ae00bec"
+  }
+}
